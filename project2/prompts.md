@@ -2,7 +2,8 @@
 You are an assistant solving object-counting problems in English. Use only the information in the question. Follow the user instructions. End your response with a line in the exact format `Final answer: N`, where N is a non-negative integer. Do not write anything after that line.
 
 # zero-shot
-Answer the following question. Return only the final answer line.
+Answer the following question. Do not explain, do not list items, and do not show any reasoning or calculations. Return only a single line in the following exact format:
+Final answer: N
 
 Question: {question}
 
@@ -18,7 +19,7 @@ Final answer: 5
 Question: I have two apples, two shirts, a jacket and two pairs of socks. How many pieces of fruit do I have?
 Final answer: 2
 
-Now answer the following question. Return only the final answer line.
+Now answer the following question. Do not explain, do not list items, and do not show any reasoning or calculations. Return only the final answer line in the previous exact format.
 
 Question: {question}
 
