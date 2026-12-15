@@ -1,0 +1,16 @@
+model,technique,n,parser_accuracy_pct,judge_accuracy_pct,judge_invalid_count,judge_parser_disagreements,median_seconds,strict_sample_valid_pct,robust_sample_valid_pct,pal_execution_success_pct,strict_plurality_accuracy_pct,strict_plurality_abstentions,strict_absolute_accuracy_pct,strict_absolute_abstentions,robust_plurality_accuracy_pct,robust_plurality_abstentions,robust_absolute_accuracy_pct,robust_absolute_abstentions
+qwen3.5-2b,cot,50,86.0,86.0,0,0,4.13,100.0,100.0,,,,,,,,,
+qwen3.5-2b,few-shot,50,34.0,34.0,0,0,0.32,100.0,100.0,,,,,,,,,
+qwen3.5-2b,pal,50,90.0,90.0,0,0,1.68,,,100.0,,,,,,,,
+qwen3.5-2b,self-consistency,50,82.0,86.0,0,2,21.17,92.8,96.8,,84.0,4.0,80.0,6.0,84.0,3.0,82.0,4.0
+qwen3.5-2b,zero-shot,50,48.0,48.0,0,0,0.32,100.0,100.0,,,,,,,,,
+qwen3.5-4b,cot,50,90.0,90.0,0,0,6.25,98.0,98.0,,,,,,,,,
+qwen3.5-4b,few-shot,50,46.0,46.0,0,0,0.54,100.0,100.0,,,,,,,,,
+qwen3.5-4b,pal,50,98.0,98.0,0,0,3.07,,,100.0,,,,,,,,
+qwen3.5-4b,self-consistency,50,96.0,96.0,0,0,30.93,99.6,99.6,,96.0,0.0,96.0,0.0,96.0,0.0,96.0,0.0
+qwen3.5-4b,zero-shot,50,56.0,56.0,0,0,0.5,100.0,100.0,,,,,,,,,
+qwen3.5-9b,cot,50,96.0,96.0,0,0,12.97,100.0,100.0,,,,,,,,,
+qwen3.5-9b,few-shot,50,42.0,42.0,0,0,0.84,100.0,100.0,,,,,,,,,
+qwen3.5-9b,pal,50,100.0,100.0,0,0,4.86,,,100.0,,,,,,,,
+qwen3.5-9b,self-consistency,50,98.0,98.0,0,0,64.31,99.2,100.0,,98.0,1.0,98.0,1.0,98.0,1.0,98.0,1.0
+qwen3.5-9b,zero-shot,50,52.0,52.0,0,0,0.72,100.0,100.0,,,,,,,,,
