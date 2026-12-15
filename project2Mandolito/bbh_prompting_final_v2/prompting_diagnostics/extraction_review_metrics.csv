@@ -1,0 +1,3 @@
+parser,n,exact_agreement_pct,missed_integer,false_extraction,wrong_integer
+strict_prediction,17,82.3529411764706,3,0,0
+robust_prediction,17,94.11764705882354,1,0,0
