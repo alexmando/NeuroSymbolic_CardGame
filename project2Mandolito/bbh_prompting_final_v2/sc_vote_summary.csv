@@ -1,0 +1,13 @@
+model,status,top_support,n,total_instances,pct
+qwen3.5-2b,absolute_majority,3,8,50,16.0
+qwen3.5-2b,absolute_majority,4,10,50,20.0
+qwen3.5-2b,absolute_majority,5,28,50,56.0
+qwen3.5-2b,insufficient_support,2,1,50,2.0
+qwen3.5-2b,tie,2,3,50,6.0
+qwen3.5-4b,absolute_majority,3,6,50,12.0
+qwen3.5-4b,absolute_majority,4,5,50,10.0
+qwen3.5-4b,absolute_majority,5,39,50,78.0
+qwen3.5-9b,absolute_majority,3,1,50,2.0
+qwen3.5-9b,absolute_majority,4,1,50,2.0
+qwen3.5-9b,absolute_majority,5,47,50,94.0
+qwen3.5-9b,tie,2,1,50,2.0
